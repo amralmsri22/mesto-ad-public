@@ -59,7 +59,7 @@
   placeholder="Имя"
   minlength="2"
   maxlength="40"
-  pattern="[A-Za-zА-Яа-яЁё -]+"
+  pattern="[A-Za-zА-Яа-яЁё \x2d]+"
   data-error-message="Разрешены только латинские и кириллические буквы, пробелы и дефис."
   required
 />
@@ -103,7 +103,7 @@
   placeholder="Название карточки"
   minlength="2"
   maxlength="30"
-  pattern="[A-Za-zА-Яа-яЁё -]+"
+  pattern="[A-Za-zА-Яа-яЁё \x2d]+"
   data-error-message="Разрешены только латинские и кириллические буквы, пробелы и дефис."
   required
 />
