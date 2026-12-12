@@ -9,7 +9,7 @@
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-DYxOKvqA.js"></script>
+    <script type="module" crossorigin src="./assets/index-rx9SeaF-.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BEao-Vn5.css">
   </head>
 
@@ -51,16 +51,18 @@
 
           <form class="popup__form" name="edit-profile" novalidate>
             <label class="popup__label">
-              <input
-                type="text"
-                name="user-name"
-                id="user-name"
-                class="popup__input popup__input_type_name"
-                placeholder="Имя"
-                minlength="2"
-                maxlength="40"
-                required
-              />
+         <input
+  type="text"
+  name="user-name"
+  id="user-name"
+  class="popup__input popup__input_type_name"
+  placeholder="Имя"
+  minlength="2"
+  maxlength="40"
+  pattern="[A-Za-zА-Яа-яЁё -]+"
+  data-error-message="Разрешены только латинские и кириллические буквы, пробелы и дефис."
+  required
+/>
               <span class="popup__error" id="user-name-error"></span>
             </label>
 
@@ -93,16 +95,18 @@
 
           <form class="popup__form" name="new-place" novalidate>
             <label class="popup__label">
-              <input
-                type="text"
-                name="place-name"
-                id="place-name"
-                class="popup__input popup__input_type_card-name"
-                placeholder="Название карточки"
-                minlength="2"
-                maxlength="30"
-                required
-              />
+         <input
+  type="text"
+  name="place-name"
+  id="place-name"
+  class="popup__input popup__input_type_card-name"
+  placeholder="Название карточки"
+  minlength="2"
+  maxlength="30"
+  pattern="[A-Za-zА-Яа-яЁё -]+"
+  data-error-message="Разрешены только латинские и кириллические буквы, пробелы и дефис."
+  required
+/>
               <span class="popup__error" id="place-name-error"></span>
             </label>
 
